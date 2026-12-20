@@ -1,0 +1,11 @@
+{
+  "public_key": "GAVEXZN7ADGXVQRT3ZSA24J4IX3Q6TYURJEXIFLIITQO2CBOQU4LSYUX",
+  "tx_hash": "616c946b5d22f795be10121e76ccb0c73c0a7edc03a0dc137249c53203232267",
+  "ledger": 6350563,
+  "memo_hash_hex": "f310b5eb77d0373d1e6374806f2cd680622703390241124f37849e7fd533a4ba",
+  "contract": "CTR-001",
+  "event": "flood-aceh-2025-11",
+  "months": 3,
+  "date": "2026-12-20",
+  "explorer": "https://stellar.expert/explorer/testnet/tx/616c946b5d22f795be10121e76ccb0c73c0a7edc03a0dc137249c53203232267"
+}
